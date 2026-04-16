@@ -56,3 +56,10 @@ model.fit(X_train, y_train)
 
 y_pred = model.predict(X_test)
 print("R2:", r2_score(y_test, y_pred))
+
+# ===== REGRESSIONSGRAF =====
+plt.scatter(y_test, y_pred, alpha=0.5)
+plt.xlabel("Verklig överlevnad")
+plt.ylabel("Predikterad överlevnad")
+plt.title("Regression: verkliga vs predikterade värden")
+plt.show()
