@@ -63,3 +63,12 @@ plt.xlabel("Verklig överlevnad")
 plt.ylabel("Predikterad överlevnad")
 plt.title("Regression: verkliga vs predikterade värden")
 plt.show()
+
+results_df = pd.DataFrame({
+    "Verklig överlevnad": y_test,
+    "Predikterad överlevnad": y_pred
+})
+
+sns.boxplot(x="Verklig överlevnad", y="Predikterad överlevnad", data=results_df)
+plt.title("Predikterade värden per verklig överlevnad")
+plt.show()
